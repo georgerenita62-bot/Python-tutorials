@@ -1,0 +1,5 @@
+n=int(input("Enter the number:"))
+print("Float:",float(n))
+print("Integer:",int(n))
+print("Complex:",complex(n))
+print("Type:",type(n))
